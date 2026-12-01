@@ -4,77 +4,100 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <link rel="shortcut icon" type="image/x-icon" href="https://CarlosOliiveir.github.io//physics-128.ico">
-{% seo %}
+    {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
     <script src="{{ '/assets/js/respond.js' | relative_url }}"></script>
+
+    <style>
+      /* Esconde o primeiro título principal escrito no conteúdo de cada página */
+      .page-content > h1:first-of-type {
+        display: none;
+      }
+    </style>
+
     <!--[if lt IE 9]>
       <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
     <![endif]-->
     <!--[if lt IE 8]>
-    <link rel="stylesheet" href="{{ '/assets/css/ie.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/css/ie.css' | relative_url }}">
     <![endif]-->
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
   </head>
-  <body><center>
-      <!--<div id="header">-->
+
+  <body>
+    <center>
       <div>
         <nav id="Menu">
-          <a href="{{ site.url }}"><button class="navbutton">Home</button></a>
           <a href="{{ site.url }}/research"><button class="navbutton">Research</button></a>
-	  <div class="dropdown"><button class="dropbtn">Projects</button>
+
+          <div class="dropdown">
+            <button class="dropbtn">Projects</button>
             <div class="dropdown-content">
               <a href="{{ site.url }}/Projects/notes">Notebooks</a>
-	      <a href="{{ site.url }}/Projects/notes">Lecture Notes</a>
-	      <a href="{{ site.url }}/Projects/events" >Events</a>
+              <a href="{{ site.url }}/Projects/notes">Lecture Notes</a>
+              <a href="{{ site.url }}/Projects/events">Events</a>
             </div>
-          </div>		
-	  <a href="{{ site.url }}/seminars"><button class="navbutton">Seminars</button></a>
-          <div class="dropdown"><button class="dropbtn">Teaching</button>
+          </div>
+
+          <a href="{{ site.url }}/seminars"><button class="navbutton">Seminars</button></a>
+
+          <div class="dropdown">
+            <button class="dropbtn">Teaching</button>
             <div class="dropdown-content">
-	      <a href="{{ site.url }}/teaching/proofs">Math Physics</a>
+              <a href="{{ site.url }}/teaching/proofs">Math Physics</a>
             </div>
-          </div> 
+          </div>
+
           <a href="{{ site.url }}/etcetera"><button class="navbutton">Et cetera</button></a>
         </nav>
 
-    <div class="wrapper">
+        <div class="wrapper">
+          <section>
+            {% assign header_title = site.title | default: site.github.repository_name %}
+            {% assign header_title_lower = header_title | downcase %}
 
-      <section>
-        <div id="title">
-          <h1 style="font-weight: 500">{{ site.title | default: site.github.repository_name }}</h1>
-          <p>{{ site.description | default: site.github.project_tagline }}</p>
-          <hr>
-          <span class="credits left">Page by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></span>
+            <div id="title">
+              {% unless header_title_lower == "home" %}
+                <h1 style="font-weight: 500">{{ header_title }}</h1>
+              {% endunless %}
+              <p>{{ site.description | default: site.github.project_tagline }}</p>
+              <hr>
+              <span class="credits left">
+                Page by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>
+              </span>
+            </div>
+
+            <div class="page-content">
+              {{ content }}
+            </div>
+          </section>
         </div>
 
-        {{ content }}
+        {% if site.google_analytics %}
+          <script>
+            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+            })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+            ga('create', '{{ site.google_analytics }}', 'auto');
+            ga('send', 'pageview');
+          </script>
+        {% endif %}
+      </div>
+    </center>
 
-      </section>
-
-    </div>
-
-    {% if site.google_analytics %}
-      <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-        ga('create', '{{ site.google_analytics }}', 'auto');
-        ga('send', 'pageview');
-      </script>
-    {% endif %}
-  </center>
-  <footer>
-	 <hr/>
-		<center>
-			<address> Jefferson Oliveira 
-			<br/> PhD Student
-			<br/><a href="https://www.iip.ufrn.br/en" target="_blank"> IIP - International Institute of Physics </a>
-			<br/><a href="mailto:jeffersontoliv@gmail.com"> Contact : jeffersontoliv@gmail.com </a>
-			<br/><a href="https://orcid.org/0000-0001-9171-5658" target="_blank"> Orcid </a>	
-			</address>
-		</center>
-	</footer>
+    <footer>
+      <hr>
+      <center>
+        <address>
+          Jefferson Oliveira
+          <br>PhD Student
+          <br><a href="https://www.iip.ufrn.br/en" target="_blank">IIP - International Institute of Physics</a>
+          <br><a href="mailto:jeffersontoliv@gmail.com">Contact: jeffersontoliv@gmail.com</a>
+          <br><a href="https://orcid.org/0000-0001-9171-5658" target="_blank">Orcid</a>
+        </address>
+      </center>
+    </footer>
   </body>
 </html>
