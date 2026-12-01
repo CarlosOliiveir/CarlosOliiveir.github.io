@@ -10,9 +10,13 @@
     <script src="{{ '/assets/js/respond.js' | relative_url }}"></script>
 
     <style>
-      /* Esconde o primeiro título principal escrito no conteúdo de cada página */
       .page-content > h1:first-of-type {
         display: none;
+      }
+
+      #Menu .navbutton,
+      #Menu .dropbtn {
+        border-radius: 8px;
       }
     </style>
 
@@ -29,6 +33,7 @@
     <center>
       <div>
         <nav id="Menu">
+          <a href="{{ site.url }}"><button class="navbutton">Home</button></a>
           <a href="{{ site.url }}/research"><button class="navbutton">Research</button></a>
 
           <div class="dropdown">
