@@ -1,7 +1,7 @@
 # Home
 
 <div align="center">
-  <img src="/readme.png" alt=" profile picture" width="200" height="200">
+  <img src="/readme.png" alt=" profile picture" width="500" height="200">
 </div>
 
 I am a PhD student, with some big interest in the interface between Quantum Information and Gravitation, i am currently also an aspiring data scientist.
