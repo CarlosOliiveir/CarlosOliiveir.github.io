@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Notes
+permalink: /Projects/notes/
 ---
 
 # Notes
