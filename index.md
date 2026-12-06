@@ -16,6 +16,5 @@ intro: "I'm a PhD student in physics studying how quantum systems share informat
 
   <div class="home-copy">
     <p>Here you'll find my research, projects, and notes on physics and data science.</p>
-    <p><a class="text-link" href="{{ '/projects/' | relative_url }}">Explore my project →</a></p>
   </div>
 </div>
