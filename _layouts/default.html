@@ -16,20 +16,23 @@
     <nav id="Menu" class="site-nav" aria-label="Main navigation">
       <a class="navbutton" href="{{ '/' | relative_url }}">Home</a>
       <a class="navbutton" href="{{ '/research' | relative_url }}">Research</a>
+      <a class="navbutton" href="{{ '/projects/' | relative_url }}">Projects</a>
       <a class="navbutton" href="{{ '/Projects/notes' | relative_url }}">Notes</a>
     </nav>
 
     <div class="wrapper">
       <section>
-        {% assign header_title = site.title | default: site.github.repository_name %}
-        <header id="title">
-          <h1>{{ header_title }}</h1>
-          <p>{{ site.description | default: site.github.project_tagline }}</p>
-          <hr>
-          <span class="credits">
-            Page by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>
-          </span>
-        </header>
+        {% if page.path == 'index.md' %}
+          {% assign header_title = site.title | default: site.github.repository_name %}
+          <header id="title">
+            <h1>{{ header_title }}</h1>
+            <p>{{ site.description | default: site.github.project_tagline }}</p>
+            <hr>
+            <span class="credits">
+              Page by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>
+            </span>
+          </header>
+        {% endif %}
 
         <main id="main-content" class="page-content">
           {{ content }}
