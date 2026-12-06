@@ -1,17 +1,22 @@
+---
+layout: default
+title: Research
+---
+
 # Research
 
-Here you can find a bit more about my research interests and projects. This includes both themes I've actually worked or have been working on and some themes that draw my attention. 
+My interests lie at the intersection of quantum information, gravitation, and mathematical physics. I am especially drawn to questions where information-theoretic ideas can make the structure of a gravitational theory easier to understand.
 
-This page is in construction, and hence things might still be a bit messy around here. 
+## Quantum information and gravitation
 
-## Quantum Field Theory in Curved Spacetime
+I study multipartite entanglement and ways of characterizing correlations in multi-party quantum systems. One direction I am developing explores how entanglement measures can be connected to topological structures, using tensor-network contractions and states inspired by topological quantum field theory.
 
-One of the biggest open problems in Physics is the quest to obtain a quantum theory of gravity. Since the 1930's it was know that General Relativity—our best description of spacetime—and Quantum Mechanics—our best description of what the Universe's fundamental laws should look like—seem to have weird behaviors when considered together. Since then, physicists have been working trying to figure out how to fit gravity and quantum phenomena together in the same picture and at all energies.
+## Topological field theory and holography
 
-In the late 1960's and early 1970's, a particularly interesting line of research was born: the idea of considering a classical gravitational field alongside quantum mechanical fields. In this approach, known as Quantum Field Theory in Curved Spacetime (QFTCS), one might still not be able to unravel all of the secrets behind full Quantum Gravity, but it is possible to obtain a better understanding of how gravity and quantum phenomena interact. For example, this approach has taught us that black holes can evaporate, particles can be created by strong fields, and much more. 
+Chern–Simons theory offers a useful setting for asking how topology and quantum information relate. I am interested in using topological field theories as controlled toy models for holographic ideas, including how changes in topology might be reflected in boundary states and entanglement signals.
 
-Much of my interest in QFTCS lie mainly on foundational aspects. I belive an important task to be pursued is to understand what a quantum field theory _is_, especially on a non-perturbative level. I believe investigating our current understanding of the world in a deeper mathemtical level might help us understand what lies beneath it. 
+## Related interests
 
-that goes beyond the typical approximations done in physics. 
+I also follow quantum field theory in curved spacetime and the functional renormalization group, especially their applications to gravity and questions about the non-perturbative structure of quantum field theory.
 
-My main interest in the FRG is concerned with its applications to QFTCS problems, although I am also curious about its applications to quantum gravity by means of the asymptotic safety program.
+This page is a work in progress. I will add project summaries, publications, and notes as they become ready to share.
