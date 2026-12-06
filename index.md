@@ -7,7 +7,7 @@ title: Home
   <img
     class="home-art"
     src="{{ '/assets/images/cozy-physics-study.png' | relative_url }}"
-    alt="Under a warm desk lamp, an open notebook bears only the handwritten question ‘why ?’."
+    alt="An open notebook with blank pages under a warm desk lamp."
     width="1536"
     height="1024"
     fetchpriority="high"
