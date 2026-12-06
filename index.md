@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+intro: "I'm a PhD student in physics studying how quantum systems share information and what that can tell us about gravity."
 ---
 
 <div class="home-intro">
@@ -14,9 +15,7 @@ title: Home
   >
 
   <div class="home-copy">
-    <h2>Exploring the connections between quantum information and gravity.</h2>
-    <p>I am a PhD student in Physics interested in the ways quantum information, gravitation, and mathematical physics can illuminate one another.</p>
-    <p>This site brings together my research interests, projects, notes, and selected resources from my studies in physics and data science.</p>
-    <p><a class="text-link" href="{{ '/research' | relative_url }}">Explore my research interests →</a></p>
+    <p>Here you'll find my research, projects, and notes on physics and data science.</p>
+    <p><a class="text-link" href="{{ '/projects/' | relative_url }}">Explore my project →</a></p>
   </div>
 </div>

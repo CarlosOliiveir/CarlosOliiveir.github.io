@@ -14,10 +14,10 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <nav id="Menu" class="site-nav" aria-label="Main navigation">
-      <a class="navbutton" href="{{ '/' | relative_url }}">Home</a>
-      <a class="navbutton" href="{{ '/research' | relative_url }}">Research</a>
-      <a class="navbutton" href="{{ '/projects/' | relative_url }}">Projects</a>
-      <a class="navbutton" href="{{ '/Projects/notes' | relative_url }}">Notes</a>
+      <a class="navbutton" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a class="navbutton" href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+      <a class="navbutton" href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+      <a class="navbutton" href="{{ '/Projects/notes/' | relative_url }}"{% if page.url == '/Projects/notes/' %} aria-current="page"{% endif %}>Notes</a>
     </nav>
 
     <div class="wrapper">
@@ -26,11 +26,8 @@
           {% assign header_title = site.title | default: site.github.repository_name %}
           <header id="title">
             <h1>{{ header_title }}</h1>
-            <p>{{ site.description | default: site.github.project_tagline }}</p>
+            <p>{{ page.intro | default: site.description | escape }}</p>
             <hr>
-            <span class="credits">
-              Page by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>
-            </span>
           </header>
         {% endif %}
 

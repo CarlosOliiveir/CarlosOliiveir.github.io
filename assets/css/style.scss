@@ -173,11 +173,6 @@ section {
   border-top: 2px solid var(--moss);
 }
 
-.credits {
-  color: var(--muted);
-  font-size: 0.78rem;
-}
-
 .page-content {
   color: var(--text);
 }
@@ -241,16 +236,6 @@ section {
   border: 1px solid var(--line);
   border-radius: 1rem;
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
-}
-
-.home-copy .eyebrow {
-  margin: 0 0 0.6rem;
-  color: var(--moss-light);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  line-height: 1.5;
-  text-transform: uppercase;
 }
 
 .home-copy h2 {
@@ -343,4 +328,20 @@ section {
   *::after {
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Keep the current page visible in keyboard and touch navigation. */
+.navbutton[aria-current="page"] {
+  color: var(--moss-light) !important;
+  border-bottom-color: var(--moss);
+  border-radius: 0;
+}
+
+.page-content > h1:first-child {
+  margin-top: 0;
+}
+
+#title p {
+  max-width: 52ch;
+  margin-inline: auto;
 }
