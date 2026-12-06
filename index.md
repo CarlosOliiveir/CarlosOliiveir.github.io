@@ -14,7 +14,6 @@ title: Home
   >
 
   <div class="home-copy">
-    <p class="eyebrow">Physics · Quantum information · Gravitation</p>
     <h2>Exploring the connections between quantum information and gravity.</h2>
     <p>I am a PhD student in Physics interested in the ways quantum information, gravitation, and mathematical physics can illuminate one another.</p>
     <p>This site brings together my research interests, projects, notes, and selected resources from my studies in physics and data science.</p>
