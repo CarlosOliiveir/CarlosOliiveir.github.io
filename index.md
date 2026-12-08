@@ -8,7 +8,7 @@ intro: "I'm a PhD student in physics studying how quantum systems share informat
   <img
     class="home-art"
     src="{{ '/assets/images/cozy-physics-study.png' | relative_url }}"
-    alt="An open notebook with blank pages under a warm desk lamp."
+    alt="image"
     width="1536"
     height="1024"
     fetchpriority="high"
