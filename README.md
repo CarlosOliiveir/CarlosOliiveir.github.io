@@ -1,6 +1,6 @@
 # Jefferson Oliveira
 
-PhD student in Physics exploring the connections between quantum information and gravitation.
+PhD student in Physics exploring the connections between quantum information and gravity.
 
 [my personal page](https://carlosoliiveir.github.io/) · [Research](https://carlosoliiveir.github.io/research/) · [Notes](https://carlosoliiveir.github.io/Projects/notes/)
 
