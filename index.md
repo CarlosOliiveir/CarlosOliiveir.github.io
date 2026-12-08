@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-intro: "I'm a PhD student in physics studying how quantum systems share information and what that can tell us about gravity."
+intro: "I'm a PhD student in physics studying quantum gravity."
 ---
 
 <div class="home-intro">
